@@ -1,0 +1,19 @@
+{
+  "name": "Shorter onboarding",
+  "control": {
+    "visitors": 2000,
+    "conversions": 240,
+    "guardrail": 90
+  },
+  "variant": {
+    "visitors": 2000,
+    "conversions": 310,
+    "guardrail": 99
+  },
+  "alpha": 0.05,
+  "guardrailMaxIncrease": 0.02,
+  "minimumLift": 0.005,
+  "baseline": 0.12,
+  "mde": 0.02,
+  "power": 0.8
+}
