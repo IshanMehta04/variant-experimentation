@@ -2,6 +2,18 @@
 
 A working, dependency-free product portfolio prototype.
 
+![Variant — sample analysis preview](docs/sample-analysis.svg)
+
+*Illustrative visualization of the included synthetic dataset, not a live application screenshot.*
+
+**Validation:** 7/7 automated core checks passed. [See the test plan](docs/QA.md) for remaining validation.
+
+## Example product decision
+
+The synthetic test returns +3.5 percentage points of absolute lift, approximate 95% interval +1.37 to +5.63 pp and two-sided p ≈ 0.0013. The observed adverse-event increase is 0.45 pp; the configured rules return a candidate-to-ship recommendation, subject to design and guardrail review.
+
+**Decision to explore:** Review experiment design and guardrails before release.
+
 ## Product problem
 Teams often confuse statistical significance with a decision to ship, or overlook harmful secondary outcomes.
 

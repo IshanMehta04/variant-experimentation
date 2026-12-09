@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" role="img" aria-label="Variant synthetic example results" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1040" height="540" rx="24" fill="#F7F8FA"/>
+<rect x="28" y="28" width="984" height="110" rx="16" fill="#15232C"/>
+<text x="54" y="57" font-size="12" letter-spacing="2" fill="#B5CFD1">EXPERIMENTATION · PORTFOLIO PROTOTYPE</text>
+<text x="54" y="91" font-size="30" font-weight="bold" fill="white">Variant</text>
+<text x="54" y="118" font-size="14" fill="#D7E2E5">Separate a promising experiment from a defensible release.</text>
+<rect x="28" y="154" width="320" height="100" rx="12" fill="#FFFFFF" stroke="#DCE3E7"/><text x="48" y="186" font-size="13" fill="#536471">Control conversion</text><text x="48" y="232" font-size="34" font-weight="bold" fill="#78679A">12.0%</text><rect x="360" y="154" width="320" height="100" rx="12" fill="#FFFFFF" stroke="#DCE3E7"/><text x="380" y="186" font-size="13" fill="#536471">Variant conversion</text><text x="380" y="232" font-size="34" font-weight="bold" fill="#78679A">15.5%</text><rect x="692" y="154" width="320" height="100" rx="12" fill="#FFFFFF" stroke="#DCE3E7"/><text x="712" y="186" font-size="13" fill="#536471">Absolute lift</text><text x="712" y="232" font-size="34" font-weight="bold" fill="#78679A">+3.5 pp</text>
+<rect x="28" y="270" width="984" height="191" rx="12" fill="#FFFFFF" stroke="#DCE3E7"/>
+<text x="48" y="298" font-size="14" font-weight="bold" fill="#243541">Sample analysis · %</text>
+<text x="48" y="329" font-size="13" fill="#344957">Control</text><rect x="225" y="314" width="650" height="17" rx="8" fill="#EDF1F3"/><rect x="225" y="314" width="390" height="17" rx="8" fill="#78679A"/><text x="890" y="329" font-size="13" font-weight="bold" fill="#243541">12%</text><text x="48" y="360" font-size="13" fill="#344957">Variant</text><rect x="225" y="345" width="650" height="17" rx="8" fill="#EDF1F3"/><rect x="225" y="345" width="503.75" height="17" rx="8" fill="#78679A"/><text x="890" y="360" font-size="13" font-weight="bold" fill="#243541">15.5%</text>
+<text x="29" y="490" font-size="14" font-weight="bold" fill="#263943">Decision:</text><text x="101" y="490" font-size="14" fill="#263943">Review experiment design and guardrails before release.</text>
+<text x="29" y="516" font-size="12" fill="#667984">Computed from synthetic sample data · Illustrative analysis, not commercial impact</text></svg>
